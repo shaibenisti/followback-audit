@@ -1,0 +1,21 @@
+{
+  "name": "followback-audit",
+  "version": "1.0.0",
+  "description": "Local, read-only tool that audits your Instagram followers vs. following and reports who does not follow you back.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "instagram",
+    "followers",
+    "audit",
+    "playwright",
+    "automation"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}

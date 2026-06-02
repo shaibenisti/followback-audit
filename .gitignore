@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Local browser session (contains your logged-in Instagram cookies)
+browser-profile/
+
+# Generated reports
+reports/
+
+# Environment files
+.env
+
+# Logs
+*.log
+
+# Local editor / agent config
+.claude/
