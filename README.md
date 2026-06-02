@@ -78,10 +78,6 @@ Microsoft Edge installation.
 If everything works, the window closes automatically when finished.
 If something fails, the window stays open and shows the error.
 
-> For extra logging that always stays on screen, use **`START_DEBUG.BAT`**
-> instead. It does the same thing but always pauses at the end so you can read
-> the output.
-
 ---
 
 ## First login
